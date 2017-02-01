@@ -11,10 +11,10 @@
 
 | Session       | Date           | Status  |
 | ------------- |:-------------:| -----:|
-| Session 1      | 9th Feb 2017 | Due |
-| Session 2      | 13th Feb 2017      |   Due |
-| Session 3 | 20th Feb 2017      |    Due |
-| Session 4      | 27th Feb 2017 | Due |
+| The Visualization Dashboard      | 9th Feb 2017 | Due |
+| Visualization of Numerical Data      | 13th Feb 2017      |   Due |
+| Visualization of Non-Numerical Data | 20th Feb 2017      |    Due |
+| The Visualization Dashboard      | 27th Feb 2017 | Due |
 | Session 5      | 04th Mar 2017      |   Due |
 | Session 6 | 10th Mar 2017      |    Due |
 | Session 7      | 17th Mar 2017 | Due |
