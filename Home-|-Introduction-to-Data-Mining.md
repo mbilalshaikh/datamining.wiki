@@ -9,8 +9,9 @@ Welcome to the Data Mining wiki!
 4-Pattern Discovery in Data Mining  
 5-Cluster Analysis in Data Mining  
 
-### Week 1  
 ##Data Visualization  
+
+### Week 1  
 ####The Computer and the Human  
 We will learn about what data visualization is, how it's used, and how computers display information. we'll also explore different types of visualization and how humans perceive information.  
 ###Quiz 1
