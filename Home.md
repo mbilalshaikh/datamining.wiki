@@ -1,4 +1,4 @@
-Welcome to the Data Mining wiki!
+``Welcome to the Data Mining wiki!
 
 
 5 Sections of the Course
