@@ -1,1 +1,1 @@
-_Course curated by @mbilalshaikh
+Course curated by @mbilalshaikh
